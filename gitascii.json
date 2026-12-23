@@ -104,6 +104,25 @@
       "locked": false,
       "visible": true,
       "zIndex": 5
+    },
+    {
+      "instanceId": "widget_43ef95eb-0fc6-4465-9c17-da0bdaaa0b88",
+      "widgetId": "godprofile-trophies",
+      "name": "Godprofile-trophies Widget",
+      "position": {
+        "x": 0,
+        "y": 948
+      },
+      "size": {
+        "width": 800,
+        "height": 280
+      },
+      "config": {
+        "accentColor": "#b6a891"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4
     }
   ],
   "globalStyles": {
@@ -120,7 +139,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797994631343_ht3yu",
-    "updatedAt": "2026-12-23T02:57:17.610Z"
+    "revision": "rev_1797995519537_fjlw6",
+    "updatedAt": "2026-12-23T03:12:06.411Z"
   }
 }
