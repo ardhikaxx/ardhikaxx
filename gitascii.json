@@ -68,15 +68,15 @@
         "customTitle": "fffffdgfdgdfgdfgdffffffffffffffffffffffgggggggggg",
         "displayName": "Yanuar Ardhika",
         "lockAspectRatio": false,
-        "modeTag": "198X MODE",
+        "modeTag": "CYBER SURV",
         "secondaryColor": "#8a8a8a",
         "ledColor": "#ffffff",
         "quoteText": "Software Engineer yang membangun sistem digital efisien dan berdampak",
         "animationType": "none",
-        "animationPreviewKey": 20,
+        "animationPreviewKey": 22,
         "roleTag": "",
         "hideDecorations": false,
-        "customBio": "",
+        "customBio": "Saya lulusan Sarjana Terapan (S.Tr.Kom.) Program Studi D4 Teknik Informatika Politeknik Negeri Jember dengan spesialisasi pengembangan web dan mobile aplikasi. Memiliki rekam jejak dalam merancang serta membangun aplikasi end-to-end yang skalabel, efisien, dan ramah pengguna — mulai dari sistem informasi instansi, proyek riset terdanai, hingga pengalaman industri. Berorientasi pada clean code, pemecahan masalah nyata, dan siap memberikan kontribusi optimal dalam pengembangan produk digital.",
         "showTitle": false
       },
       "locked": false,
@@ -120,7 +120,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1793557323342_73zhf",
-    "updatedAt": "2026-11-01T18:22:10.774Z"
+    "revision": "rev_1797994631343_ht3yu",
+    "updatedAt": "2026-12-23T02:57:17.610Z"
   }
 }
